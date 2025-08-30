@@ -1,0 +1,11 @@
+CREATE TABLE users(
+ id UUID PRIMARY KEY,
+ firstName VARCHAR NOT NULL,
+ lastName VARCHAR NOT NULL,
+ address VARCHAR NOT NULL,
+ district VARCHAR NOT NULL,
+ nationalId VARCHAR NOT NULL UNIQUE,
+ country VARCHAR NOT NULL,
+ password VARCHAR NOT NULL,
+ role VARCHAR NOT NUll
+);

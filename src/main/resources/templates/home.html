@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+
+<!-- Import meta and CSS -->
+<head th:replace="~{fragments/meta :: meta('Aranoz')}"></head>
+
+<body>
+<!-- Header -->
+<div th:replace="~{fragments/header :: header}"></div>
+
+<!-- Banner -->
+<div th:replace="~{fragments/banner :: banner}"></div>
+
+<!-- Featured Category -->
+<div th:replace="~{fragments/featured_category :: featured_category}"></div>
+
+<!-- Product List -->
+<div th:replace="~{fragments/product_list :: product_list(products=${products})}"></div>
+
+<!-- Offer -->
+<div th:replace="~{fragments/offer :: offer}"></div>
+
+<!-- Best Sellers -->
+<div th:replace="~{fragments/best_sellers :: best_sellers(products=${bestSellers})}"></div>
+
+<!-- Subscribe -->
+<div th:replace="~{fragments/subscribe :: subscribe}"></div>
+
+<!-- Client Logos -->
+<div th:replace="~{fragments/client_logos :: client_logos}"></div>
+
+<!-- Footer -->
+<div th:replace="~{fragments/footer :: footer}"></div>
+
+<!-- Scripts -->
+<div th:replace="~{fragments/scripts :: scripts}"></div>
+</body>
+</html>

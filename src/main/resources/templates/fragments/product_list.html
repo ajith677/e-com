@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<body>
+<th:block th:fragment="product_list(products)">
+    <section class="product_list section_padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-12">
+                    <div class="section_tittle text-center">
+                        <h2>Awesome <span>Shop</span></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="product_list_slider owl-carousel">
+                        <div class="single_product_list_slider">
+                            <div class="row align-items-center justify-content-between">
+                                <div class="col-lg-3 col-sm-6" th:each="product : ${products}">
+                                    <div class="single_product_item">
+                                        <img th:src="@{${product.image}}" alt="">
+                                        <div class="single_product_text">
+                                            <h4 th:text="${product.name}">Quartz Belt Watch</h4>
+                                            <h3 th:text="'$' + ${product.price}">150.00</h3>
+                                            <a th:href="@{#}" class="add_cart">+ Add to Cart<i class="ti-heart"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</th:block>
+</body>
+</html>

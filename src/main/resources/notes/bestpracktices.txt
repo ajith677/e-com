@@ -1,0 +1,17 @@
+| Area                     | Best Practices                     |
+| ------------------------ | ---------------------------------- |
+| **Structure**            | Clear, layered architecture        |
+| **Controllers**          | Thin, map requests, delegate logic |
+| **Services**             | Business logic only                |
+| **Repositories**         | Spring Data, clear queries         |
+| **DTOs**                 | For API input/output               |
+| **Validation**           | Bean validation annotations        |
+| **Error Handling**       | `@ControllerAdvice`                |
+| **Logging**              | SLF4J, structured logs             |
+| **Config**               | Profiles, externalized configs     |
+| **Security**             | Spring Security, JWT               |
+| **Testing**              | Unit + integration tests           |
+| **Views**                | Fragments, clean data passing      |
+| **Pagination**           | `Pageable` usage                   |
+| **Dependency Injection** | Constructor-based                  |
+| **Pitfalls**             | Avoid logic in wrong layers        |
